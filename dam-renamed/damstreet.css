@@ -1,0 +1,130 @@
+body{
+background-color: brown;
+text-align: center;
+margin-top: 12%;
+}
+
+.dam{
+    display: flex;
+    justify-items: center;
+}
+
+.slider{
+    position: relative;
+    width: 100%;
+    margin: auto;
+  
+   
+}
+
+
+.slider img{
+    width: 500px;
+    height: 300px;
+  object-fit:contain;
+  display: none;
+  align-items: center;
+
+}
+
+img.displaySlide{
+    display: inline-block;
+}
+
+.prev, .next{
+    position: absolute;
+    background-color: transparent;
+    top:110px;
+    color: black;
+    border: none;
+    box-shadow:  5px 5px 20px rgb(72, 72, 71);
+    
+}
+.prev{
+    left:320px;
+}
+.next{
+    right:320px;
+}
+
+.click-register, .home{
+    margin-top: 20px;
+    padding:7px 30px;
+    background-color: green;
+   border: none;
+   font-size: x-large;
+   color: white;
+   
+}
+
+.click-register{
+border-radius: 7px;
+transition:  border-radius 20sc;
+}
+
+.click-register:hover{
+ border-radius: 25px;
+
+}
+.click-register:active{
+    background-color: blue;
+    color:green;
+}
+
+.statements{
+   background-color: rgb(238, 219, 10);
+   display: inline-block;
+   padding: 5px 12px;
+}
+
+
+.mission-statements, .vision-statements{
+text-align: center;
+font-size: larger;
+text-align:left;
+width: 300px;
+}
+.mission-statements{
+margin-left:100px; 
+}
+
+.vision-statements{
+    margin-right: 100px;
+}
+
+.contestants-profile{
+    display: block;
+   justify-content: center;
+   margin-top: 100px;
+}
+
+.dam-contestant-2024 profile{
+  color: darkgoldenrod;
+}
+
+.div-champ-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: end;
+    gap: 10px;
+   
+}
+
+.profiling,  img{
+    width: 280px;
+    object-fit: contain;
+}
+
+.profiling{
+    display: block;
+    position: relative;
+} 
+.profile-info{
+background-color: darkgoldenrod;
+position: absolute;
+bottom: 10px;
+line-height: 20px;
+font-weight: bold;
+opacity: 15px;
+}

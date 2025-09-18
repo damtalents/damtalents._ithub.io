@@ -1,0 +1,2 @@
+
+   slideElem[slideIndex] .classList.add('.
